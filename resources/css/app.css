@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn {
+    @apply px-3 py-1.5 rounded-md uppercase tracking-widest font-medium transition-colors duration-200 text-xs;
+  }
+
+  .btn-primary {
+    @apply bg-black text-white hover:bg-gray-800 active:bg-gray-700 ease-in-out;
+  }
+
+  .btn-secondary {
+    @apply text-gray-800 hover:bg-gray-200 active:bg-gray-300 ease-in-out;
+  }
+
+  .textarea {
+    @apply max-w-full text-sm rounded-xl resize-none border-2 border-gray-300  focus:border-black focus:ring-0;
+  }
+
+  .card {
+    @apply p-4 rounded-2xl border bg-white shadow;
+  }
+
+  .avatar {
+    @apply rounded-full size-10 object-cover
+  }
+
+  .username {
+    @apply font-medium text-gray-900;
+  }
+
+  .post-image {
+    @apply w-full aspect-square object-cover;
+  }
+
+  .upload-icon {
+    @apply w-6 h-6 p-1.5 rounded-full hover:bg-gray-200 active:bg-gray-300 transition-colors duration-200 ease-in-out;
+  }
+
+  .icon {
+    @apply w-9 h-9 p-1.5 hover:scale-110 transition-transform duration-200;
+  }
+
+  .action-btn {
+    @apply rounded-full hover:bg-gray-200 active:bg-gray-300 transition-colors duration-200 ease-in-out;
+  }
+
+  .error {
+    @apply text-red-500 text-sm;
+  }
+
+  .file-indicator {
+    @apply mt-1 px-1 text-sm text-green-600;
+  }
+
+  .toast {
+    @apply fixed top-16 left-1/2 transform -translate-x-1/2 bg-black text-white px-4 py-3 rounded-lg shadow-lg;
+  }
+
+  .dropdown {
+    @apply inline-flex items-center px-3 py-2 border border-transparent text-sm leading-4 font-medium rounded-md text-black dark:text-gray-800 bg-white dark:bg-gray-800 hover:text-gray-700 dark:hover:text-gray-300 focus:outline-none transition ease-in-out duration-150
+  }
+
+}
